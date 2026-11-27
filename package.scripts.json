@@ -1,0 +1,13 @@
+{
+  "_comment": "Merge these into the template's package.json (keep its build/app:* scripts).",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src",
+    "test": "node --import ./tools/register.mjs tools/selftest.mjs",
+    "sim": "node --import ./tools/register.mjs tools/sim.mjs frames.json"
+  },
+  "devDependencies": {
+    "eslint": "^9",
+    "typescript-eslint": "^8"
+  }
+}

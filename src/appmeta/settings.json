@@ -1,0 +1,87 @@
+{
+  "format_version": 1,
+  "version": 3,
+  "fields": {
+    "github": {
+      "label": "GitHub Actions (off = Jenkins)",
+      "type": "boolean",
+      "default": false
+    },
+    "jenkins_url": {
+      "label": "Jenkins URL",
+      "type": "string",
+      "default": ""
+    },
+    "job": {
+      "label": "Job (a, b/c ...)",
+      "type": "string",
+      "default": ""
+    },
+    "user": {
+      "label": "User",
+      "type": "string",
+      "default": ""
+    },
+    "api_token": {
+      "label": "Jenkins API token",
+      "type": "string",
+      "default": ""
+    },
+    "gh_token": {
+      "label": "GitHub token (optional, Actions: read)",
+      "type": "string",
+      "default": ""
+    },
+    "gh_repo": {
+      "label": "GitHub repo (owner/name, a, b)",
+      "type": "string",
+      "default": ""
+    },
+    "gh_workflow": {
+      "label": "GitHub workflow file (optional)",
+      "type": "string",
+      "default": ""
+    },
+    "gh_branch": {
+      "label": "GitHub branch (optional)",
+      "type": "string",
+      "default": ""
+    },
+    "poll_idle_s": {
+      "label": "Check for builds every, s",
+      "type": "integer",
+      "default": 30,
+      "min": 10,
+      "max": 300,
+      "step": 10
+    },
+    "poll_build_s": {
+      "label": "While a build runs, every, s",
+      "type": "integer",
+      "default": 3,
+      "min": 2,
+      "max": 15,
+      "step": 1
+    },
+    "led_alerts": {
+      "label": "LED alerts",
+      "type": "boolean",
+      "default": true
+    },
+    "fail_sound": {
+      "label": "Fail sound (shared/...)",
+      "type": "string",
+      "default": ""
+    },
+    "ok_sound": {
+      "label": "Fixed sound (shared/...)",
+      "type": "string",
+      "default": ""
+    },
+    "demo": {
+      "label": "Demo mode (no server needed)",
+      "type": "boolean",
+      "default": false
+    }
+  }
+}
